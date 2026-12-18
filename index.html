@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Cute animal match</title>
-<meta name="claude:search" content="A matching game, endless or in two-minute rounds, on a 10 by 10 board of ten kinds of cute animal faces. Tap two of the same animal that sit next to each other to clear them, ask for a hint when stuck, pause or restart any time, and the board shuffles itself when no pair is left; tiles above drop down and new animals fall in from the top. Quick back-to-back matches build a combo for bonus points, the best score is remembered, with soft pastel styling and cheerful generated sound effects. Similar to tile-matching and match-pair puzzle games.">
+<title>Paw Pairs</title>
+<meta name="claude:search" content="Paw Pairs is a matching game, endless or in two-minute rounds, on a 10 by 10 board of ten kinds of cute pawed animal faces. Tap two of the same animal that sit next to each other to clear them, ask for a hint when stuck, pause or restart any time, and the board shuffles itself when no pair is left; tiles above drop down and new animals fall in from the top. Quick back-to-back matches build a combo for bonus points, the best score is remembered, with soft pastel styling and cheerful generated sound effects. Similar to tile-matching and match-pair puzzle games.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -75,7 +75,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </style>
 </head>
 <body>
-<header><h1>Cute animal match</h1><button id="mute" aria-label="Mute sound">🔊</button></header>
+<header><h1>Paw Pairs 🐾</h1><button id="mute" aria-label="Mute sound">🔊</button></header>
 <div id="hud">
   <div class="stat"><small>Score</small><b id="score">0</b></div>
   <div class="stat" id="combo"><small>Combo</small><b id="cb">x1</b></div>
@@ -109,7 +109,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 <div id="tools"><button id="hintBtn" disabled>💡 Hint</button><button id="pauseBtn" disabled>⏸ Pause</button><button id="restartBtn" disabled>↻ Restart</button></div>
 <script>
 {
-const N=10, KINDS=[['🐱','#ffe3a3'],['🐶','#e9ddcc'],['🐰','#f3d9ff'],['🐼','#e6eef2'],['🐨','#d4e4ff'],['🦊','#ffc9a8'],['🐸','#c9f2c0'],['🐷','#ffcfe0'],['🐯','#ffe0b0'],['🐹','#f5e6d6']];
+const N=10, KINDS=[['🐱','#ffe3a3'],['🐶','#e9ddcc'],['🐰','#f3d9ff'],['🐼','#e6eef2'],['🐨','#d4e4ff'],['🦊','#ffc9a8'],['🐻','#c9f2c0'],['🦁','#ffcfe0'],['🐯','#ffe0b0'],['🐹','#f5e6d6']];
 const ROUND=120, COMBO_WINDOW=2500;
 const $=id=>document.getElementById(id);
 const board=$('board');
