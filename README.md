@@ -9,6 +9,7 @@ Tap two touching friends, watch them hop, sparkle and pop, and chain quick match
 ![Made with one HTML file](https://img.shields.io/badge/made%20with-one%20HTML%20file-ff4f8b)
 ![No install](https://img.shields.io/badge/install-none-7fd8c3)
 ![Plays on phone and desktop](https://img.shields.io/badge/plays%20on-phone%20%26%20desktop-b48cff)
+![MIT License](https://img.shields.io/badge/license-MIT-ffb347)
 
 | ☀️ Light mode | 🌙 Dark mode |
 | :---: | :---: |
@@ -57,6 +58,10 @@ The combo resets if you wait longer than 2.5 seconds or tap two animals that don
 ## 🚀 Play it
 
 No install and no build step. Download `index.html` from the [latest release](../../releases/latest) and open it in any modern browser on your phone or computer.
+
+## 📄 License
+
+Paw Pairs is released under the [MIT License](LICENSE).
 
 ---
 
