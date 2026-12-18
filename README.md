@@ -58,6 +58,11 @@ The combo resets if you wait longer than 2.5 seconds or tap two animals that don
 
 No install and no build step. Download `index.html` from the [latest release](../../releases/latest) and open it in any modern browser on your phone or computer.
 
+## 💕 Credits
+
+- **[EverInWonder](https://github.com/EverInWonder):** game idea, design and direction
+- **Claude:** coding partner
+
 ---
 
 <div align="center">Made with 💕 and lots of paws 🐾</div>
