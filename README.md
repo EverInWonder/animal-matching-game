@@ -35,6 +35,10 @@ No coding needed, and no typing either! Grab your kid, open your favorite AI ass
 **4. Now it's your kid's turn**<br>
 Ask them: "What should we add next?" Then hand them the mic. The sillier the idea, the better!
 
+## 🚀 Play it
+
+No install and no build step. Download `index.html` from the [latest release](../../releases/latest) and open it in any modern browser on your phone or computer.
+
 ## 🎮 How to play
 
 1. Pick **Endless** (play as long as you like) or a **2-minute round**.
@@ -70,10 +74,6 @@ The combo resets if you wait longer than 2.5 seconds or tap two animals that don
 - ⏸️ Pause, ↻ Restart and 💡 Hint buttons
 - 🔀 Auto-shuffle when no pair is left
 - 🌗 Pink light theme and purple dark theme
-
-## 🚀 Play it
-
-No install and no build step. Download `index.html` from the [latest release](../../releases/latest) and open it in any modern browser on your phone or computer.
 
 ## 📄 License
 
