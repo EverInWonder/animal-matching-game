@@ -19,6 +19,22 @@ Tap two touching friends, watch them hop, sparkle and pop, and chain quick match
 
 </div>
 
+## 🪄 Build Your Own with AI
+
+No coding needed, and no typing either! Grab your kid, open your favorite AI assistant, tap the mic, and let them be the boss. They just say what they want, and the AI builds it. Here are some things to say to get started:
+
+**1. Start with the big idea**<br>
+"Make me a matching game with super cute animals! I want a big 10×10 board, a 2-minute timer, extra points when I go fast, and cute sounds."
+
+**2. Make up the rules**<br>
+"I can only match two animals if they're right next to each other. If I get stuck, give me a hint. If there are no matches left, mix them all up!"
+
+**3. Make it even cuter**<br>
+"When I match two animals, make them do a happy hop, with hearts popping out everywhere!"
+
+**4. Now it's your kid's turn**<br>
+Ask them: "What should we add next?" Then hand them the mic. The sillier the idea, the better!
+
 ## 🎮 How to play
 
 1. Pick **Endless** (play as long as you like) or a **2-minute round**.
@@ -58,22 +74,6 @@ The combo resets if you wait longer than 2.5 seconds or tap two animals that don
 ## 🚀 Play it
 
 No install and no build step. Download `index.html` from the [latest release](../../releases/latest) and open it in any modern browser on your phone or computer.
-
-## 🪄 Build Your Own with AI
-
-No coding needed, and no typing either! Grab your kid, open your favorite AI assistant, tap the mic, and let them be the boss. They just say what they want, and the AI builds it. Here are some things to say to get started:
-
-**1. Start with the big idea**<br>
-"Make me a matching game with super cute animals! I want a big 10×10 board, a 2-minute timer, extra points when I go fast, and cute sounds."
-
-**2. Make up the rules**<br>
-"I can only match two animals if they're right next to each other. If I get stuck, give me a hint. If there are no matches left, mix them all up!"
-
-**3. Make it even cuter**<br>
-"When I match two animals, make them do a happy hop, with hearts popping out everywhere!"
-
-**4. Now it's your kid's turn**<br>
-Ask them: "What should we add next?" Then hand them the mic. The sillier the idea, the better!
 
 ## 📄 License
 
