@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐾 A First AI Project Idea for Your Kid: Paw Pairs
+# 🐾 Paw Pairs: Build Your Kid's First AI Project Together
 
 **A cozy, cute matching game where every animal has paws.**
 
